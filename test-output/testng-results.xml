@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-08T14:48:23 IST" name="Suite" finished-at="2025-10-08T14:48:51 IST" duration-ms="28054">
+    <groups>
+    </groups>
+    <test started-at="2025-10-08T14:48:23 IST" name="Test" finished-at="2025-10-08T14:48:51 IST" duration-ms="28054">
+      <class name="Nepal_TestCases.Nepal_Careers_Page_Test">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:Nepal_TestCases.Nepal_Careers_Page_Test@7b324585]" started-at="2025-10-08T14:48:23 IST" name="setup" finished-at="2025-10-08T14:48:25 IST" duration-ms="2178" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Nepal_TestCases.Nepal_Careers_Page_Test@7b324585]" started-at="2025-10-08T14:48:25 IST" name="setup" finished-at="2025-10-08T14:48:27 IST" duration-ms="1926" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Work_With_Us_Button()[pri:0, instance:Nepal_TestCases.Nepal_Careers_Page_Test@7b324585]" started-at="2025-10-08T14:48:27 IST" name="Work_With_Us_Button" description="." finished-at="2025-10-08T14:48:28 IST" duration-ms="1181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Work_With_Us_Button -->
+        <test-method signature="Step_Into_The_Future_Video_Button()[pri:1, instance:Nepal_TestCases.Nepal_Careers_Page_Test@7b324585]" started-at="2025-10-08T14:48:28 IST" name="Step_Into_The_Future_Video_Button" description="." finished-at="2025-10-08T14:48:28 IST" duration-ms="158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Step_Into_The_Future_Video_Button -->
+        <test-method signature="First_Image_Arrow_Buttons()[pri:2, instance:Nepal_TestCases.Nepal_Careers_Page_Test@7b324585]" started-at="2025-10-08T14:48:28 IST" name="First_Image_Arrow_Buttons" description="." finished-at="2025-10-08T14:48:33 IST" duration-ms="5241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- First_Image_Arrow_Buttons -->
+        <test-method signature="Second_Image_Arrow_Buttons()[pri:3, instance:Nepal_TestCases.Nepal_Careers_Page_Test@7b324585]" started-at="2025-10-08T14:48:33 IST" name="Second_Image_Arrow_Buttons" description="." finished-at="2025-10-08T14:48:38 IST" duration-ms="4410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Second_Image_Arrow_Buttons -->
+        <test-method signature="Search_Field()[pri:4, instance:Nepal_TestCases.Nepal_Careers_Page_Test@7b324585]" started-at="2025-10-08T14:48:38 IST" name="Search_Field" description="." finished-at="2025-10-08T14:48:49 IST" duration-ms="10621" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Search_Field -->
+        <test-method signature="Lead()[pri:5, instance:Nepal_TestCases.Nepal_Careers_Page_Test@7b324585]" started-at="2025-10-08T14:48:49 IST" name="Lead" description="." finished-at="2025-10-08T14:48:51 IST" duration-ms="2178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Lead -->
+      </class> <!-- Nepal_TestCases.Nepal_Careers_Page_Test -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

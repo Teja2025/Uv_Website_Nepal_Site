@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <parameter name="os" value="Windows"/>
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="Nepal_TestCases.Nepal_LocationPage_Test">
+        <methods>
+          <include name="Enquire_Now"/>
+          <include name="test_Ride_Now"/>
+          <include name="Book_Your_F77"/>
+          <include name="Enter_The_Space"/>
+          <include name="Uv_Space_Station_ArrowButtons"/>
+          <include name="setup"/>
+          <include name="setup"/>
+          <include name="TechDesign_Lifestyle_ArrowButtons"/>
+        </methods>
+      </class> <!-- Nepal_TestCases.Nepal_LocationPage_Test -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
